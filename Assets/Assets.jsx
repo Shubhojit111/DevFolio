@@ -10,6 +10,8 @@ import CreamyMobile from "@/Assets/images/CreamyMobile.png";
 import Wearit from "@/Assets/images/Wearit.png";
 import Fightclub from "@/Assets/images/fightclub.png";
 import DevCreates from "@/Assets/images/DevCreates.png";
+import Beoplay from "@/Assets/images/beoplay-headphones.png";
+
 
 const Assets = {
   Techzuno,
@@ -23,7 +25,8 @@ const Assets = {
   CreamyMobile,
   Wearit,
   Fightclub,
-  DevCreates
+  DevCreates,
+  Beoplay
 };
 
 export default Assets;
