@@ -26,7 +26,7 @@ const Assets = {
   Wearit,
   Fightclub,
   DevCreates,
-  Beoplay
+  Beoplay,
 };
 
 export default Assets;
