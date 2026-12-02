@@ -10,20 +10,20 @@ import { getTechIcon } from "@/Assets/techIcons.jsx";
 
 const projects = [
   {
-    title: "Techzuno Agency",
-    category: "Full Stack & Design Services",
-    year: "2025",
-    image: Assets.Techzuno,
-    link: "https://techzuno.vercel.app/",
-    tech: ["Next.js", "MERN Stack", "GSAP Animations", "Tailwind CSS"],
-  },
-  {
     title: "Hostzuno Platform",
     category: "Web Hosting Services Layout",
     year: "2025",
     image: Assets.Hostzuno,
     link: "https://hostzuno.vercel.app/",
     tech: ["Next.js", "Tailwind CSS", "MERN Stack", "GSAP Animations"],
+  },
+  {
+    title: "Beoplay Headphones",
+    category: "Modern Website for premiium headphone brand",
+    year: "2026",
+    image: Assets.Beoplay,
+    link: "https://beoplay-headphones.vercel.app/",
+    tech: ["Next.js", "Tailwind", "Framer", "Lenis", "GSAP"],
   },
   {
     title: "Dune",
@@ -72,14 +72,6 @@ const projects = [
     image: Assets.DevCreates,
     link: "https://dev-createss.vercel.app/",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-  },
-  {
-    title: "Wati Homepage",
-    category: "Interactive Homepage Reconstruction",
-    year: "2024",
-    image: Assets.Wati,
-    link: "https://wati-ashy.vercel.app/",
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "GSAP"],
   },
   {
     title: "Significo Web Clone",
